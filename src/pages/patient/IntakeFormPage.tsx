@@ -123,7 +123,7 @@ const questionnaire: Questionnaire = {
           linkId: 'gender-identity',
           text: 'Gender Identity',
           type: 'choice',
-          answerValueSet: 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.32',
+          answerValueSet: 'http://hl7.org/fhir/ValueSet/administrative-gender',
           required: true,
         },
         {
@@ -172,7 +172,7 @@ const questionnaire: Questionnaire = {
           linkId: 'allergy-substance',
           text: 'Substance',
           type: 'choice',
-          answerValueSet: 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1186.8',
+          answerValueSet: 'http://example.com/ValueSet/demo-allergyintolerance-code',
         },
         {
           linkId: 'allergy-reaction',
@@ -196,7 +196,7 @@ const questionnaire: Questionnaire = {
           linkId: 'medication-code',
           text: 'Medication Name',
           type: 'choice',
-          answerValueSet: 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1010.4',
+          answerValueSet: 'http://hl7.org/fhir/ValueSet/medication-codes',
         },
         {
           linkId: 'medication-note',
@@ -265,7 +265,7 @@ const questionnaire: Questionnaire = {
           linkId: 'immunization-vaccine',
           text: 'Vaccine',
           type: 'choice',
-          answerValueSet: 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1010.6',
+          answerValueSet: 'http://hl7.org/fhir/ValueSet/vaccine-code',
         },
         {
           linkId: 'immunization-date',
@@ -400,7 +400,7 @@ const questionnaire: Questionnaire = {
               linkId: 'related-person-gender-identity',
               text: 'Gender Identity',
               type: 'choice',
-              answerValueSet: 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.32',
+              answerValueSet: 'http://hl7.org/fhir/ValueSet/administrative-gender',
             },
           ],
         },
@@ -427,7 +427,7 @@ const questionnaire: Questionnaire = {
           linkId: 'smoking-status',
           text: 'Smoking Status',
           type: 'choice',
-          answerValueSet: 'http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.11.20.9.38',
+          answerValueSet: 'http://hl7.org/fhir/ValueSet/observation-status',
         },
         {
           linkId: 'veteran-status',

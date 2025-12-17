@@ -10,10 +10,19 @@ Pull the HAPI docker image:
 docker pull hapiproject/hapi:latest
 ```
 
-Run the HAPI docker image and be sure to enable GraphQL:
+Run the HAPI docker image with GraphQL, CORS, and Hibernate Search enabled:
 
 ```bash
-docker run -p 8080:8080 -e HAPI_FHIR_GRAPHQL_ENABLED=true hapiproject/hapi:latest
+docker run -p 8080:8080 \
+  -e HAPI_FHIR_GRAPHQL_ENABLED=true \
+  -e HAPI_FHIR_TESTER_HOME_SERVER_ADDRESS=http://localhost:8080/fhir \
+  -e HAPI_FHIR_CORS_ENABLED=true \
+  -e "HAPI_FHIR_CORS_ALLOWED_ORIGIN=*" \
+  -e "SPRING_JPA_PROPERTIES_HIBERNATE_SEARCH_ENABLED=true" \
+  -e "SPRING_JPA_PROPERTIES_HIBERNATE_SEARCH_BACKEND_TYPE=lucene" \
+  -e "SPRING_JPA_PROPERTIES_HIBERNATE_SEARCH_BACKEND_ANALYSIS_CONFIGURER=ca.uhn.fhir.jpa.search.HapiHSearchAnalysisConfigurers\$HapiLuceneAnalysisConfigurer" \
+  -e "SPRING_JPA_PROPERTIES_HIBERNATE_SEARCH_BACKEND_DIRECTORY_TYPE=local-heap" \
+  hapiproject/hapi:latest
 ```
 
 Now the HAPI server is running on `http://localhost:8080/`.
@@ -59,6 +68,7 @@ Here are the only changes we made to the original Medplum Provider app to work w
 2. Set a custom `fhirUrlPath` to `fhir` versus the default `fhir/R4`
 3. Add an override `getProfile` method to return a sample `Practitioner` resource
 4. Add an override `getProjectMembership` method to return a sample `ProjectMembership` resource
+5. Hard-coded accessToken: 'guest-token', for demo purposes since HAPI server does not implement a real OAuth2 flow out of the box.
 
 Auth works out-of-the-box with Medplum. HAPI's starter bundle does not include any users, so you will need to create a user in HAPI to test the auth flow.
 

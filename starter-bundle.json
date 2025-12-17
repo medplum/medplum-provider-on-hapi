@@ -4,6 +4,1018 @@
   "entry": [
     {
       "request": {
+        "method": "PUT",
+        "url": "CodeSystem/administrative-gender"
+      },
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "administrative-gender",
+        "url": "http://hl7.org/fhir/administrative-gender",
+        "version": "4.0.1",
+        "name": "AdministrativeGender",
+        "title": "Administrative Gender",
+        "status": "active",
+        "caseSensitive": true,
+        "content": "complete",
+        "concept": [
+          {
+            "code": "male",
+            "display": "Male"
+          },
+          {
+            "code": "female",
+            "display": "Female"
+          },
+          {
+            "code": "other",
+            "display": "Other"
+          },
+          {
+            "code": "unknown",
+            "display": "Unknown"
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/administrative-gender"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "administrative-gender",
+        "url": "http://hl7.org/fhir/ValueSet/administrative-gender",
+        "version": "4.0.1",
+        "name": "AdministrativeGender",
+        "title": "Administrative Gender",
+        "status": "active",
+        "expansion": {
+          "contains": [
+            {
+              "system": "http://hl7.org/fhir/administrative-gender",
+              "code": "male",
+              "display": "Male"
+            },
+            {
+              "system": "http://hl7.org/fhir/administrative-gender",
+              "code": "female",
+              "display": "Female"
+            },
+            {
+              "system": "http://hl7.org/fhir/administrative-gender",
+              "code": "other",
+              "display": "Other"
+            },
+            {
+              "system": "http://hl7.org/fhir/administrative-gender",
+              "code": "unknown",
+              "display": "Unknown"
+            }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/administrative-gender",
+              "concept": [
+                {
+                  "code": "male",
+                  "display": "Male"
+                },
+                {
+                  "code": "female",
+                  "display": "Female"
+                },
+                {
+                  "code": "other",
+                  "display": "Other"
+                },
+                {
+                  "code": "unknown",
+                  "display": "Unknown"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "CodeSystem/demo-allergen-codes"
+      },
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "demo-allergen-codes",
+        "url": "http://example.com/demo-allergen-codes",
+        "version": "1.0.0",
+        "name": "DemoAllergenCodes",
+        "title": "Demo Allergen Codes",
+        "status": "active",
+        "caseSensitive": true,
+        "content": "complete",
+        "concept": [
+          { "code": "penicillin", "display": "Penicillin" },
+          { "code": "aspirin", "display": "Aspirin" },
+          { "code": "sulfa", "display": "Sulfa drugs" },
+          { "code": "latex", "display": "Latex" },
+          { "code": "peanut", "display": "Peanut" },
+          { "code": "tree-nut", "display": "Tree nuts" },
+          { "code": "shellfish", "display": "Shellfish" },
+          { "code": "egg", "display": "Egg" },
+          { "code": "milk", "display": "Milk" },
+          { "code": "soy", "display": "Soy" },
+          { "code": "wheat", "display": "Wheat" },
+          { "code": "fish", "display": "Fish" },
+          { "code": "bee-venom", "display": "Bee venom" },
+          { "code": "ibuprofen", "display": "Ibuprofen" },
+          { "code": "codeine", "display": "Codeine" },
+          { "code": "contrast-dye", "display": "Contrast dye" },
+          { "code": "nsaid", "display": "NSAIDs" },
+          { "code": "morphine", "display": "Morphine" },
+          { "code": "tetracycline", "display": "Tetracycline" },
+          { "code": "erythromycin", "display": "Erythromycin" }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/demo-allergyintolerance-code"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "demo-allergyintolerance-code",
+        "url": "http://example.com/ValueSet/demo-allergyintolerance-code",
+        "version": "1.0.0",
+        "name": "AllergyIntoleranceCode",
+        "title": "Allergy Intolerance Code (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://example.com/demo-allergen-codes", "code": "penicillin", "display": "Penicillin" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "aspirin", "display": "Aspirin" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "sulfa", "display": "Sulfa drugs" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "latex", "display": "Latex" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "peanut", "display": "Peanut" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "tree-nut", "display": "Tree nuts" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "shellfish", "display": "Shellfish" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "egg", "display": "Egg" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "milk", "display": "Milk" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "soy", "display": "Soy" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "wheat", "display": "Wheat" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "fish", "display": "Fish" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "bee-venom", "display": "Bee venom" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "ibuprofen", "display": "Ibuprofen" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "codeine", "display": "Codeine" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "contrast-dye", "display": "Contrast dye" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "nsaid", "display": "NSAIDs" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "morphine", "display": "Morphine" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "tetracycline", "display": "Tetracycline" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "erythromycin", "display": "Erythromycin" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://example.com/demo-allergen-codes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/allergyintolerance-code"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "allergyintolerance-code",
+        "url": "http://hl7.org/fhir/ValueSet/allergyintolerance-code",
+        "version": "1.0.0",
+        "name": "AllergyIntoleranceCode",
+        "title": "Allergy Intolerance Code (Demo Override)",
+        "status": "active",
+        "description": "Custom override of the standard FHIR AllergyIntolerance code ValueSet using demo codes instead of SNOMED CT",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://example.com/demo-allergen-codes", "code": "penicillin", "display": "Penicillin" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "aspirin", "display": "Aspirin" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "sulfa", "display": "Sulfa drugs" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "latex", "display": "Latex" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "peanut", "display": "Peanut" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "tree-nut", "display": "Tree nuts" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "shellfish", "display": "Shellfish" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "egg", "display": "Egg" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "milk", "display": "Milk" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "soy", "display": "Soy" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "wheat", "display": "Wheat" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "fish", "display": "Fish" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "bee-venom", "display": "Bee venom" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "ibuprofen", "display": "Ibuprofen" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "codeine", "display": "Codeine" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "contrast-dye", "display": "Contrast dye" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "nsaid", "display": "NSAIDs" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "morphine", "display": "Morphine" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "tetracycline", "display": "Tetracycline" },
+            { "system": "http://example.com/demo-allergen-codes", "code": "erythromycin", "display": "Erythromycin" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://example.com/demo-allergen-codes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "CodeSystem/demo-medication-codes"
+      },
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "demo-medication-codes",
+        "url": "http://example.com/demo-medication-codes",
+        "version": "1.0.0",
+        "name": "DemoMedicationCodes",
+        "title": "Demo Medication Codes",
+        "status": "active",
+        "caseSensitive": true,
+        "content": "complete",
+        "concept": [
+          { "code": "acetaminophen", "display": "Acetaminophen (Tylenol)" },
+          { "code": "ibuprofen", "display": "Ibuprofen (Advil, Motrin)" },
+          { "code": "aspirin", "display": "Aspirin" },
+          { "code": "lisinopril", "display": "Lisinopril" },
+          { "code": "metformin", "display": "Metformin" },
+          { "code": "amlodipine", "display": "Amlodipine" },
+          { "code": "metoprolol", "display": "Metoprolol" },
+          { "code": "omeprazole", "display": "Omeprazole (Prilosec)" },
+          { "code": "losartan", "display": "Losartan" },
+          { "code": "albuterol", "display": "Albuterol" },
+          { "code": "gabapentin", "display": "Gabapentin" },
+          { "code": "hydrochlorothiazide", "display": "Hydrochlorothiazide" },
+          { "code": "atorvastatin", "display": "Atorvastatin (Lipitor)" },
+          { "code": "levothyroxine", "display": "Levothyroxine (Synthroid)" },
+          { "code": "simvastatin", "display": "Simvastatin (Zocor)" },
+          { "code": "montelukast", "display": "Montelukast (Singulair)" },
+          { "code": "fluticasone", "display": "Fluticasone" },
+          { "code": "pantoprazole", "display": "Pantoprazole (Protonix)" },
+          { "code": "furosemide", "display": "Furosemide (Lasix)" },
+          { "code": "prednisone", "display": "Prednisone" },
+          { "code": "amoxicillin", "display": "Amoxicillin" },
+          { "code": "azithromycin", "display": "Azithromycin (Z-Pack)" },
+          { "code": "sertraline", "display": "Sertraline (Zoloft)" },
+          { "code": "fluoxetine", "display": "Fluoxetine (Prozac)" },
+          { "code": "escitalopram", "display": "Escitalopram (Lexapro)" }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/medication-codes"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "medication-codes",
+        "url": "http://hl7.org/fhir/ValueSet/medication-codes",
+        "version": "1.0.0",
+        "name": "MedicationCodes",
+        "title": "Medication Codes (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://example.com/demo-medication-codes", "code": "acetaminophen", "display": "Acetaminophen (Tylenol)" },
+            { "system": "http://example.com/demo-medication-codes", "code": "ibuprofen", "display": "Ibuprofen (Advil, Motrin)" },
+            { "system": "http://example.com/demo-medication-codes", "code": "aspirin", "display": "Aspirin" },
+            { "system": "http://example.com/demo-medication-codes", "code": "lisinopril", "display": "Lisinopril" },
+            { "system": "http://example.com/demo-medication-codes", "code": "metformin", "display": "Metformin" },
+            { "system": "http://example.com/demo-medication-codes", "code": "amlodipine", "display": "Amlodipine" },
+            { "system": "http://example.com/demo-medication-codes", "code": "metoprolol", "display": "Metoprolol" },
+            { "system": "http://example.com/demo-medication-codes", "code": "omeprazole", "display": "Omeprazole (Prilosec)" },
+            { "system": "http://example.com/demo-medication-codes", "code": "losartan", "display": "Losartan" },
+            { "system": "http://example.com/demo-medication-codes", "code": "albuterol", "display": "Albuterol" },
+            { "system": "http://example.com/demo-medication-codes", "code": "gabapentin", "display": "Gabapentin" },
+            { "system": "http://example.com/demo-medication-codes", "code": "hydrochlorothiazide", "display": "Hydrochlorothiazide" },
+            { "system": "http://example.com/demo-medication-codes", "code": "atorvastatin", "display": "Atorvastatin (Lipitor)" },
+            { "system": "http://example.com/demo-medication-codes", "code": "levothyroxine", "display": "Levothyroxine (Synthroid)" },
+            { "system": "http://example.com/demo-medication-codes", "code": "simvastatin", "display": "Simvastatin (Zocor)" },
+            { "system": "http://example.com/demo-medication-codes", "code": "montelukast", "display": "Montelukast (Singulair)" },
+            { "system": "http://example.com/demo-medication-codes", "code": "fluticasone", "display": "Fluticasone" },
+            { "system": "http://example.com/demo-medication-codes", "code": "pantoprazole", "display": "Pantoprazole (Protonix)" },
+            { "system": "http://example.com/demo-medication-codes", "code": "furosemide", "display": "Furosemide (Lasix)" },
+            { "system": "http://example.com/demo-medication-codes", "code": "prednisone", "display": "Prednisone" },
+            { "system": "http://example.com/demo-medication-codes", "code": "amoxicillin", "display": "Amoxicillin" },
+            { "system": "http://example.com/demo-medication-codes", "code": "azithromycin", "display": "Azithromycin (Z-Pack)" },
+            { "system": "http://example.com/demo-medication-codes", "code": "sertraline", "display": "Sertraline (Zoloft)" },
+            { "system": "http://example.com/demo-medication-codes", "code": "fluoxetine", "display": "Fluoxetine (Prozac)" },
+            { "system": "http://example.com/demo-medication-codes", "code": "escitalopram", "display": "Escitalopram (Lexapro)" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://example.com/demo-medication-codes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "CodeSystem/demo-condition-codes"
+      },
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "demo-condition-codes",
+        "url": "http://example.com/demo-condition-codes",
+        "version": "1.0.0",
+        "name": "DemoConditionCodes",
+        "title": "Demo Condition Codes",
+        "status": "active",
+        "caseSensitive": true,
+        "content": "complete",
+        "concept": [
+          { "code": "hypertension", "display": "Hypertension (High blood pressure)" },
+          { "code": "diabetes-type2", "display": "Type 2 Diabetes" },
+          { "code": "diabetes-type1", "display": "Type 1 Diabetes" },
+          { "code": "asthma", "display": "Asthma" },
+          { "code": "copd", "display": "COPD (Chronic obstructive pulmonary disease)" },
+          { "code": "heart-disease", "display": "Heart disease" },
+          { "code": "arthritis", "display": "Arthritis" },
+          { "code": "depression", "display": "Depression" },
+          { "code": "anxiety", "display": "Anxiety disorder" },
+          { "code": "cancer", "display": "Cancer (specify type)" },
+          { "code": "stroke", "display": "Stroke" },
+          { "code": "kidney-disease", "display": "Chronic kidney disease" },
+          { "code": "liver-disease", "display": "Liver disease" },
+          { "code": "thyroid-disorder", "display": "Thyroid disorder" },
+          { "code": "osteoporosis", "display": "Osteoporosis" },
+          { "code": "migraine", "display": "Migraine" },
+          { "code": "epilepsy", "display": "Epilepsy" },
+          { "code": "gerd", "display": "GERD (Acid reflux)" },
+          { "code": "sleep-apnea", "display": "Sleep apnea" },
+          { "code": "allergic-rhinitis", "display": "Allergic rhinitis (Hay fever)" }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/us-core-condition-code"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "us-core-condition-code",
+        "url": "http://hl7.org/fhir/us/core/ValueSet/us-core-condition-code",
+        "version": "1.0.0",
+        "name": "USCoreConditionCode",
+        "title": "US Core Condition Code (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://example.com/demo-condition-codes", "code": "hypertension", "display": "Hypertension (High blood pressure)" },
+            { "system": "http://example.com/demo-condition-codes", "code": "diabetes-type2", "display": "Type 2 Diabetes" },
+            { "system": "http://example.com/demo-condition-codes", "code": "diabetes-type1", "display": "Type 1 Diabetes" },
+            { "system": "http://example.com/demo-condition-codes", "code": "asthma", "display": "Asthma" },
+            { "system": "http://example.com/demo-condition-codes", "code": "copd", "display": "COPD (Chronic obstructive pulmonary disease)" },
+            { "system": "http://example.com/demo-condition-codes", "code": "heart-disease", "display": "Heart disease" },
+            { "system": "http://example.com/demo-condition-codes", "code": "arthritis", "display": "Arthritis" },
+            { "system": "http://example.com/demo-condition-codes", "code": "depression", "display": "Depression" },
+            { "system": "http://example.com/demo-condition-codes", "code": "anxiety", "display": "Anxiety disorder" },
+            { "system": "http://example.com/demo-condition-codes", "code": "cancer", "display": "Cancer (specify type)" },
+            { "system": "http://example.com/demo-condition-codes", "code": "stroke", "display": "Stroke" },
+            { "system": "http://example.com/demo-condition-codes", "code": "kidney-disease", "display": "Chronic kidney disease" },
+            { "system": "http://example.com/demo-condition-codes", "code": "liver-disease", "display": "Liver disease" },
+            { "system": "http://example.com/demo-condition-codes", "code": "thyroid-disorder", "display": "Thyroid disorder" },
+            { "system": "http://example.com/demo-condition-codes", "code": "osteoporosis", "display": "Osteoporosis" },
+            { "system": "http://example.com/demo-condition-codes", "code": "migraine", "display": "Migraine" },
+            { "system": "http://example.com/demo-condition-codes", "code": "epilepsy", "display": "Epilepsy" },
+            { "system": "http://example.com/demo-condition-codes", "code": "gerd", "display": "GERD (Acid reflux)" },
+            { "system": "http://example.com/demo-condition-codes", "code": "sleep-apnea", "display": "Sleep apnea" },
+            { "system": "http://example.com/demo-condition-codes", "code": "allergic-rhinitis", "display": "Allergic rhinitis (Hay fever)" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://example.com/demo-condition-codes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "CodeSystem/demo-vaccine-codes"
+      },
+      "resource": {
+        "resourceType": "CodeSystem",
+        "id": "demo-vaccine-codes",
+        "url": "http://example.com/demo-vaccine-codes",
+        "version": "1.0.0",
+        "name": "DemoVaccineCodes",
+        "title": "Demo Vaccine Codes",
+        "status": "active",
+        "caseSensitive": true,
+        "content": "complete",
+        "concept": [
+          { "code": "covid-19", "display": "COVID-19 vaccine" },
+          { "code": "flu", "display": "Influenza (Flu) vaccine" },
+          { "code": "tdap", "display": "Tdap (Tetanus, Diphtheria, Pertussis)" },
+          { "code": "mmr", "display": "MMR (Measles, Mumps, Rubella)" },
+          { "code": "varicella", "display": "Varicella (Chickenpox) vaccine" },
+          { "code": "hpv", "display": "HPV vaccine" },
+          { "code": "hep-a", "display": "Hepatitis A vaccine" },
+          { "code": "hep-b", "display": "Hepatitis B vaccine" },
+          { "code": "pneumococcal", "display": "Pneumococcal vaccine" },
+          { "code": "shingles", "display": "Shingles (Herpes Zoster) vaccine" },
+          { "code": "meningococcal", "display": "Meningococcal vaccine" },
+          { "code": "polio", "display": "Polio vaccine" },
+          { "code": "rotavirus", "display": "Rotavirus vaccine" },
+          { "code": "hib", "display": "Hib (Haemophilus influenzae type b)" },
+          { "code": "dtap", "display": "DTaP (pediatric)" }
+        ]
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/vaccine-code"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "vaccine-code",
+        "url": "http://hl7.org/fhir/ValueSet/vaccine-code",
+        "version": "1.0.0",
+        "name": "VaccineCode",
+        "title": "Vaccine Code (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://example.com/demo-vaccine-codes", "code": "covid-19", "display": "COVID-19 vaccine" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "flu", "display": "Influenza (Flu) vaccine" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "tdap", "display": "Tdap (Tetanus, Diphtheria, Pertussis)" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "mmr", "display": "MMR (Measles, Mumps, Rubella)" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "varicella", "display": "Varicella (Chickenpox) vaccine" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "hpv", "display": "HPV vaccine" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "hep-a", "display": "Hepatitis A vaccine" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "hep-b", "display": "Hepatitis B vaccine" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "pneumococcal", "display": "Pneumococcal vaccine" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "shingles", "display": "Shingles (Herpes Zoster) vaccine" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "meningococcal", "display": "Meningococcal vaccine" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "polio", "display": "Polio vaccine" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "rotavirus", "display": "Rotavirus vaccine" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "hib", "display": "Hib (Haemophilus influenzae type b)" },
+            { "system": "http://example.com/demo-vaccine-codes", "code": "dtap", "display": "DTaP (pediatric)" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://example.com/demo-vaccine-codes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/us-core-usps-state"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "us-core-usps-state",
+        "url": "http://hl7.org/fhir/us/core/ValueSet/us-core-usps-state",
+        "version": "1.0.0",
+        "name": "USCoreUSPSState",
+        "title": "US Core USPS State (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "https://www.usps.com/", "code": "AL", "display": "Alabama" },
+            { "system": "https://www.usps.com/", "code": "AK", "display": "Alaska" },
+            { "system": "https://www.usps.com/", "code": "AZ", "display": "Arizona" },
+            { "system": "https://www.usps.com/", "code": "AR", "display": "Arkansas" },
+            { "system": "https://www.usps.com/", "code": "CA", "display": "California" },
+            { "system": "https://www.usps.com/", "code": "CO", "display": "Colorado" },
+            { "system": "https://www.usps.com/", "code": "CT", "display": "Connecticut" },
+            { "system": "https://www.usps.com/", "code": "DE", "display": "Delaware" },
+            { "system": "https://www.usps.com/", "code": "FL", "display": "Florida" },
+            { "system": "https://www.usps.com/", "code": "GA", "display": "Georgia" },
+            { "system": "https://www.usps.com/", "code": "HI", "display": "Hawaii" },
+            { "system": "https://www.usps.com/", "code": "ID", "display": "Idaho" },
+            { "system": "https://www.usps.com/", "code": "IL", "display": "Illinois" },
+            { "system": "https://www.usps.com/", "code": "IN", "display": "Indiana" },
+            { "system": "https://www.usps.com/", "code": "IA", "display": "Iowa" },
+            { "system": "https://www.usps.com/", "code": "KS", "display": "Kansas" },
+            { "system": "https://www.usps.com/", "code": "KY", "display": "Kentucky" },
+            { "system": "https://www.usps.com/", "code": "LA", "display": "Louisiana" },
+            { "system": "https://www.usps.com/", "code": "ME", "display": "Maine" },
+            { "system": "https://www.usps.com/", "code": "MD", "display": "Maryland" },
+            { "system": "https://www.usps.com/", "code": "MA", "display": "Massachusetts" },
+            { "system": "https://www.usps.com/", "code": "MI", "display": "Michigan" },
+            { "system": "https://www.usps.com/", "code": "MN", "display": "Minnesota" },
+            { "system": "https://www.usps.com/", "code": "MS", "display": "Mississippi" },
+            { "system": "https://www.usps.com/", "code": "MO", "display": "Missouri" },
+            { "system": "https://www.usps.com/", "code": "MT", "display": "Montana" },
+            { "system": "https://www.usps.com/", "code": "NE", "display": "Nebraska" },
+            { "system": "https://www.usps.com/", "code": "NV", "display": "Nevada" },
+            { "system": "https://www.usps.com/", "code": "NH", "display": "New Hampshire" },
+            { "system": "https://www.usps.com/", "code": "NJ", "display": "New Jersey" },
+            { "system": "https://www.usps.com/", "code": "NM", "display": "New Mexico" },
+            { "system": "https://www.usps.com/", "code": "NY", "display": "New York" },
+            { "system": "https://www.usps.com/", "code": "NC", "display": "North Carolina" },
+            { "system": "https://www.usps.com/", "code": "ND", "display": "North Dakota" },
+            { "system": "https://www.usps.com/", "code": "OH", "display": "Ohio" },
+            { "system": "https://www.usps.com/", "code": "OK", "display": "Oklahoma" },
+            { "system": "https://www.usps.com/", "code": "OR", "display": "Oregon" },
+            { "system": "https://www.usps.com/", "code": "PA", "display": "Pennsylvania" },
+            { "system": "https://www.usps.com/", "code": "RI", "display": "Rhode Island" },
+            { "system": "https://www.usps.com/", "code": "SC", "display": "South Carolina" },
+            { "system": "https://www.usps.com/", "code": "SD", "display": "South Dakota" },
+            { "system": "https://www.usps.com/", "code": "TN", "display": "Tennessee" },
+            { "system": "https://www.usps.com/", "code": "TX", "display": "Texas" },
+            { "system": "https://www.usps.com/", "code": "UT", "display": "Utah" },
+            { "system": "https://www.usps.com/", "code": "VT", "display": "Vermont" },
+            { "system": "https://www.usps.com/", "code": "VA", "display": "Virginia" },
+            { "system": "https://www.usps.com/", "code": "WA", "display": "Washington" },
+            { "system": "https://www.usps.com/", "code": "WV", "display": "West Virginia" },
+            { "system": "https://www.usps.com/", "code": "WI", "display": "Wisconsin" },
+            { "system": "https://www.usps.com/", "code": "WY", "display": "Wyoming" },
+            { "system": "https://www.usps.com/", "code": "DC", "display": "District of Columbia" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "https://www.usps.com/"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/omb-race-category"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "omb-race-category",
+        "url": "http://hl7.org/fhir/us/core/ValueSet/omb-race-category",
+        "version": "1.0.0",
+        "name": "OMBRaceCategory",
+        "title": "OMB Race Category (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "urn:oid:2.16.840.1.113883.6.238", "code": "1002-5", "display": "American Indian or Alaska Native" },
+            { "system": "urn:oid:2.16.840.1.113883.6.238", "code": "2028-9", "display": "Asian" },
+            { "system": "urn:oid:2.16.840.1.113883.6.238", "code": "2054-5", "display": "Black or African American" },
+            { "system": "urn:oid:2.16.840.1.113883.6.238", "code": "2076-8", "display": "Native Hawaiian or Other Pacific Islander" },
+            { "system": "urn:oid:2.16.840.1.113883.6.238", "code": "2106-3", "display": "White" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor", "code": "UNK", "display": "Unknown" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor", "code": "ASKU", "display": "Asked but unknown" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.238"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/omb-ethnicity-category"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "omb-ethnicity-category",
+        "url": "http://hl7.org/fhir/us/core/ValueSet/omb-ethnicity-category",
+        "version": "1.0.0",
+        "name": "OMBEthnicityCategory",
+        "title": "OMB Ethnicity Category (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "urn:oid:2.16.840.1.113883.6.238", "code": "2135-2", "display": "Hispanic or Latino" },
+            { "system": "urn:oid:2.16.840.1.113883.6.238", "code": "2186-5", "display": "Not Hispanic or Latino" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor", "code": "UNK", "display": "Unknown" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-NullFlavor", "code": "ASKU", "display": "Asked but unknown" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "urn:oid:2.16.840.1.113883.6.238"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/us-core-sexual-orientation"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "us-core-sexual-orientation",
+        "url": "http://hl7.org/fhir/us/core/ValueSet/us-core-sexual-orientation",
+        "version": "1.0.0",
+        "name": "USCoreSexualOrientation",
+        "title": "US Core Sexual Orientation (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://example.com/sexual-orientation", "code": "heterosexual", "display": "Heterosexual (straight)" },
+            { "system": "http://example.com/sexual-orientation", "code": "homosexual-male", "display": "Gay" },
+            { "system": "http://example.com/sexual-orientation", "code": "homosexual-female", "display": "Lesbian" },
+            { "system": "http://example.com/sexual-orientation", "code": "bisexual", "display": "Bisexual" },
+            { "system": "http://example.com/sexual-orientation", "code": "other", "display": "Other" },
+            { "system": "http://example.com/sexual-orientation", "code": "unknown", "display": "Unknown" },
+            { "system": "http://example.com/sexual-orientation", "code": "choose-not-to-disclose", "display": "Choose not to disclose" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://example.com/sexual-orientation"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/v3-FamilyMember"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "v3-FamilyMember",
+        "url": "http://terminology.hl7.org/ValueSet/v3-FamilyMember",
+        "version": "1.0.0",
+        "name": "V3FamilyMember",
+        "title": "V3 Family Member (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode", "code": "FTH", "display": "Father" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode", "code": "MTH", "display": "Mother" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode", "code": "BRO", "display": "Brother" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode", "code": "SIS", "display": "Sister" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode", "code": "GRFTH", "display": "Grandfather" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode", "code": "GRMTH", "display": "Grandmother" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode", "code": "SON", "display": "Son" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode", "code": "DAU", "display": "Daughter" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode", "code": "UNCLE", "display": "Uncle" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode", "code": "AUNT", "display": "Aunt" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode", "code": "COUSN", "display": "Cousin" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode", "code": "SPS", "display": "Spouse" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-RoleCode"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/v3-LivingArrangement"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "v3-LivingArrangement",
+        "url": "http://terminology.hl7.org/ValueSet/v3-LivingArrangement",
+        "version": "1.0.0",
+        "name": "V3LivingArrangement",
+        "title": "V3 Living Arrangement (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-LivingArrangement", "code": "H", "display": "Independent Household" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-LivingArrangement", "code": "M", "display": "Nomadic" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-LivingArrangement", "code": "T", "display": "Transient" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-LivingArrangement", "code": "I", "display": "Institution" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-LivingArrangement", "code": "CS", "display": "Community Shelter" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-LivingArrangement", "code": "G", "display": "Group Home" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-LivingArrangement", "code": "N", "display": "Nursing Home" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-LivingArrangement", "code": "X", "display": "Extended care facility" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-LivingArrangement", "code": "SL", "display": "Homeless" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-LivingArrangement"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/v3-EducationLevel"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "v3-EducationLevel",
+        "url": "http://terminology.hl7.org/ValueSet/v3-EducationLevel",
+        "version": "1.0.0",
+        "name": "V3EducationLevel",
+        "title": "V3 Education Level (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-EducationLevel", "code": "ELEM", "display": "Elementary School" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-EducationLevel", "code": "SEC", "display": "Some High School" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-EducationLevel", "code": "HS", "display": "High School or equivalent" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-EducationLevel", "code": "SCOL", "display": "Some College" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-EducationLevel", "code": "ASSOC", "display": "Associate degree" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-EducationLevel", "code": "BD", "display": "Bachelor's degree" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-EducationLevel", "code": "GD", "display": "Graduate degree" },
+            { "system": "http://terminology.hl7.org/CodeSystem/v3-EducationLevel", "code": "POSTG", "display": "Postgraduate degree" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/v3-EducationLevel"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/condition-clinical"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "condition-clinical",
+        "url": "http://hl7.org/fhir/ValueSet/condition-clinical",
+        "version": "1.0.0",
+        "name": "ConditionClinical",
+        "title": "Condition Clinical Status (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "active", "display": "Active" },
+            { "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "recurrence", "display": "Recurrence" },
+            { "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "relapse", "display": "Relapse" },
+            { "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "inactive", "display": "Inactive" },
+            { "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "remission", "display": "Remission" },
+            { "system": "http://terminology.hl7.org/CodeSystem/condition-clinical", "code": "resolved", "display": "Resolved" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/condition-clinical"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/subscriber-relationship"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "subscriber-relationship",
+        "url": "http://hl7.org/fhir/ValueSet/subscriber-relationship",
+        "version": "1.0.0",
+        "name": "SubscriberRelationship",
+        "title": "Subscriber Relationship (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship", "code": "self", "display": "Self" },
+            { "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship", "code": "spouse", "display": "Spouse" },
+            { "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship", "code": "child", "display": "Child" },
+            { "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship", "code": "parent", "display": "Parent" },
+            { "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship", "code": "common", "display": "Common Law Spouse" },
+            { "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship", "code": "other", "display": "Other" },
+            { "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship", "code": "injured", "display": "Injured Party" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/subscriber-relationship"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/languages"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "languages",
+        "url": "http://hl7.org/fhir/ValueSet/languages",
+        "version": "1.0.0",
+        "name": "Languages",
+        "title": "Common Languages (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "urn:ietf:bcp:47", "code": "en", "display": "English" },
+            { "system": "urn:ietf:bcp:47", "code": "es", "display": "Spanish" },
+            { "system": "urn:ietf:bcp:47", "code": "zh", "display": "Chinese" },
+            { "system": "urn:ietf:bcp:47", "code": "tl", "display": "Tagalog" },
+            { "system": "urn:ietf:bcp:47", "code": "vi", "display": "Vietnamese" },
+            { "system": "urn:ietf:bcp:47", "code": "ar", "display": "Arabic" },
+            { "system": "urn:ietf:bcp:47", "code": "fr", "display": "French" },
+            { "system": "urn:ietf:bcp:47", "code": "ko", "display": "Korean" },
+            { "system": "urn:ietf:bcp:47", "code": "ru", "display": "Russian" },
+            { "system": "urn:ietf:bcp:47", "code": "pt", "display": "Portuguese" },
+            { "system": "urn:ietf:bcp:47", "code": "de", "display": "German" },
+            { "system": "urn:ietf:bcp:47", "code": "ja", "display": "Japanese" },
+            { "system": "urn:ietf:bcp:47", "code": "hi", "display": "Hindi" },
+            { "system": "urn:ietf:bcp:47", "code": "it", "display": "Italian" },
+            { "system": "urn:ietf:bcp:47", "code": "pl", "display": "Polish" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "urn:ietf:bcp:47"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/observation-status"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "observation-status",
+        "url": "http://hl7.org/fhir/ValueSet/observation-status",
+        "version": "1.0.0",
+        "name": "ObservationStatus",
+        "title": "Observation Status (Demo - used for smoking status)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://example.com/smoking-status", "code": "current-every-day", "display": "Current every day smoker" },
+            { "system": "http://example.com/smoking-status", "code": "current-some-day", "display": "Current some day smoker" },
+            { "system": "http://example.com/smoking-status", "code": "former", "display": "Former smoker" },
+            { "system": "http://example.com/smoking-status", "code": "never", "display": "Never smoker" },
+            { "system": "http://example.com/smoking-status", "code": "unknown", "display": "Unknown if ever smoked" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://example.com/smoking-status"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/pregnancy-status"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "pregnancy-status",
+        "url": "http://example.com/pregnancy-status",
+        "version": "1.0.0",
+        "name": "PregnancyStatus",
+        "title": "Pregnancy Status (Demo)",
+        "status": "active",
+        "expansion": {
+          "timestamp": "2024-01-01T00:00:00Z",
+          "contains": [
+            { "system": "http://example.com/pregnancy-status-codes", "code": "pregnant", "display": "Pregnant" },
+            { "system": "http://example.com/pregnancy-status-codes", "code": "not-pregnant", "display": "Not Pregnant" },
+            { "system": "http://example.com/pregnancy-status-codes", "code": "unknown", "display": "Unknown" }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://example.com/pregnancy-status-codes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
+        "method": "PUT",
+        "url": "ValueSet/vsac-2.16.840.1.113762.1.4.1021.32"
+      },
+      "resource": {
+        "resourceType": "ValueSet",
+        "id": "vsac-2.16.840.1.113762.1.4.1021.32",
+        "url": "http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1021.32",
+        "name": "VSACAdministrativeGender",
+        "title": "VSAC Administrative Gender (stub)",
+        "status": "active",
+        "expansion": {
+          "contains": [
+            {
+              "system": "http://hl7.org/fhir/administrative-gender",
+              "code": "male",
+              "display": "Male"
+            },
+            {
+              "system": "http://hl7.org/fhir/administrative-gender",
+              "code": "female",
+              "display": "Female"
+            },
+            {
+              "system": "http://hl7.org/fhir/administrative-gender",
+              "code": "other",
+              "display": "Other"
+            },
+            {
+              "system": "http://hl7.org/fhir/administrative-gender",
+              "code": "unknown",
+              "display": "Unknown"
+            }
+          ]
+        },
+        "compose": {
+          "include": [
+            {
+              "system": "http://hl7.org/fhir/administrative-gender",
+              "concept": [
+                {
+                  "code": "male",
+                  "display": "Male"
+                },
+                {
+                  "code": "female",
+                  "display": "Female"
+                },
+                {
+                  "code": "other",
+                  "display": "Other"
+                },
+                {
+                  "code": "unknown",
+                  "display": "Unknown"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "request": {
         "method": "POST",
         "url": "StructureDefinition"
       },
