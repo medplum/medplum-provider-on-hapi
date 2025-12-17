@@ -17,6 +17,7 @@ const medplum = new MedplumClient({
   cacheTime: 60000,
   autoBatchTime: 100,
   extendedMode: false,
+  accessToken: 'guest-token',
 });
 
 medplum.getProfile = () => {
